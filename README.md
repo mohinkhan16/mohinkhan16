@@ -1,7 +1,7 @@
 <!-- ===================== MOHIN KHAN — GITHUB PROFILE README ===================== -->
 
 <p align="center">
-  <img width="100%" src="./banner.svg" alt="Mohin Khan, Full Stack MERN Developer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:6366F1,100:14B8A6&text=Mohin%20Khan&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20MERN%20Developer&descAlignY=58&descSize=18"/>
 </p>
 
 <p align="center">
