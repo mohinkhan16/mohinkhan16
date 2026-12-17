@@ -1,7 +1,7 @@
 <!-- ===================== MOHIN KHAN — GITHUB PROFILE README ===================== -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:6366F1,100:14B8A6&text=Mohin%20Khan&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20MERN%20Developer&descAlignY=58&descSize=18"/>
+  <img width="100%" src="./banner.svg" alt="Mohin Khan, Full Stack MERN Developer"/>
 </p>
 
 <p align="center">
@@ -70,31 +70,6 @@ portfolio: cool-queijadas-6a4ab9.netlify.app
 <td><i>In progress</i> — Hospital Management System built on the MERN stack.</td>
 </tr>
 </table>
-
-<br/>
-
-### 🐞 can you fix my bug?
-
-```js
-app.get("/hire-mohin", async (req, res) => {
-  const developer = User.findOne({ username: "mohinkhan16" });
-  res.status(200).json({ name: developer.name, openToWork: true });
-});
-```
-
-<details>
-<summary><b>👉 Click to reveal the fix</b></summary>
-<br/>
-
-`await` is missing, so `developer` is a query object instead of the user document.
-
-```js
-const developer = await User.findOne({ username: "mohinkhan16" });
-```
-
-✅ Found it? We should talk: [LinkedIn](https://www.linkedin.com/in/mohinkhan16/)
-
-</details>
 
 <br/>
 
